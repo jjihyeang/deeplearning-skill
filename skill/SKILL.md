@@ -305,3 +305,17 @@ affinity mean -7.81 / median -7.96 / best -9.97 (ChEMBL 1차 세트 -7.98 / -12.
 - 포즈 SDF: `experiment/poses/`
 - 그림: `experiment/figures/`
 - 보고서: `report/`
+
+## 13. 보고서 재현 규칙 (제출용)
+
+보고서는 다음 규칙으로 작성한 뒤 PDF로 변환하여 제출한다.
+
+- 폰트: 본문 `font-size: 11pt` 고정(`report/_make_pdf.py`의 `body` CSS를 `11pt`로 수정).
+- 분량: A4 PDF 총 20쪽 이내.
+- 서술: 표·그림 중심, 텍스트는 함축 서술. 수치·표는 실제 실행 결과로만 기재하며 근거는 `experiment/results/` CSV로 뒷받침.
+- 그림: 보고서 본문에 그림 12장 삽입(PDB 구조·리간드·포즈·overlay·표면·상호작용 barcode·최종 후보 그리드 등).
+- 모델명 명시: 보고서 개요 및 기술 부분에 사용 모델명을 `Solar Pro 4`로 명시.
+- 변환: `report/_make_pdf.py`(markdown → playwright chromium PDF). 실행 전 `playwright install chromium` 필요. weasyprint는 cairo DLL 누락으로 사용 불가.
+- 제출 패키지: `report/AI딥러닝기초_EGFR_가상스크리닝_보고서_20251287_안지혜.pdf`를 저장소에 커밋 포함.
+
+검증: PDF 페이지 수 ≤ 20, 5쪽 그림 렌더링 정상.

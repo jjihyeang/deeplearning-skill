@@ -1,0 +1,7 @@
+﻿"chembl_id","smiles"
+"CHEMBL5798593","OC(c1ccccn1)c1cc(-c2ncnc3cc(N4CCOCC4)ccc23)c(F)cc1F"
+"CHEMBL5808833","OC(c1ccc(F)c(-c2ncnc3cc(N4CCOCC4)ccc23)c1)c1nnc2ccccn12"
+"CHEMBL5927769","OC(c1ccnnc1)c1cc(-c2ncnc3cc(N4CCOCC4)ccc23)c(F)cc1Cl"
+"CHEMBL5918296","NC(=O)c1cnc2ccc(-c3c(-c4ccc(F)c(Cl)c4)ncn3C3CCOC3)nn12"
+"CHEMBL5977882","COc1nccnc1C(O)c1cc(-c2ncnc3cc(N4CCOCC4)ccc23)c(F)cc1Cl"
+"CHEMBL6057219","OCc1csc(C(O)c2cc(-c3ncnc4cc(N5CCOCC5)ccc34)c(F)cc2Cl)n1"

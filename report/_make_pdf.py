@@ -6,7 +6,7 @@ async def main():
     md_text = open('report.md', encoding='utf-8').read()
     html_body = markdown.markdown(md_text, extensions=['tables'])
     css = """
-body { font-family: sans-serif; font-size: 10.5pt; line-height: 1.5; color: #222; }
+body { font-family: sans-serif; font-size: 11pt; line-height: 1.5; color: #222; }
 h1 { font-size: 16pt; margin-top: 0.5cm; }
 h2 { font-size: 13pt; margin-top: 0.6cm; border-bottom: 1px solid #888; padding-bottom: 2pt; }
 h3 { font-size: 11pt; margin-top: 0.4cm; }

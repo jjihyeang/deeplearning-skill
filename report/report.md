@@ -6,7 +6,7 @@
   결합 포즈·상호작용 분석으로 최종 후보 6종을 도출한 프로세스 기록.
 - 산출물 위치: `experiment/scripts/`, `experiment/data/`, `experiment/results/`,
   `experiment/poses/`, `experiment/figures/`, `skill/SKILL.md`
-- 작성 시점: 2026-12-15. 본 보고서는 실제 실행된 명령·확보된 수치만 기재하며,
+- 사용 모델: Solar Pro 4. 작성 시점: 2026-12-15. 본 보고서는 실제 실행된 명령·확보된 수치만 기재하며,
   미실행·추측 항목은 "한계"로 명시한다.
 
 ---
