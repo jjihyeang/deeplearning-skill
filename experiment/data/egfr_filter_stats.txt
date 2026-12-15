@@ -1,0 +1,12 @@
+elapsed_s	932.7
+unique_candidates	202277
+count_sim_ge_0.20	202277
+count_sim_ge_0.25	33266
+count_sim_ge_0.30	8412
+count_sim_ge_0.35	3899
+count_sim_ge_0.40	2343
+count_sim_ge_0.45	1432
+threshold_used	0.2
+selected	90000
+unique_scaffolds_selected	43194
+filter_counts	{'sim_lt_020': 1669759, 'mw': 308097, 'candidates': 209178, 'props': 148003, 'logp': 456023, 'pains': 106323, 'invalid': 436}

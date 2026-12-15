@@ -1,0 +1,6 @@
+ex16 rows: 4999
+ex8 vs ex16 Spearman: 0.633
+top100 overlap (ex8 vs ex16): 52/100
+mean affinity ex8: -9.33 -> ex16: -9.12 kcal/mol
+ADMET hard pass: 13/300
+final: CHEMBL5798593, CHEMBL5808833, CHEMBL5927769, CHEMBL5918296, CHEMBL5977882, CHEMBL6057219

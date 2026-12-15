@@ -1,0 +1,11 @@
+﻿node_modules/
+report/report.pdf
+report/report_final.pdf
+report/test_md_pdf.pdf
+report/_report_tmp.html
+report/_report.html
+report/package.json
+report/package-lock.json
+experiment/poses/
+experiment/results/stage1_docking_master.csv
+experiment/data/chembl_37_egfr_top60k.txt
