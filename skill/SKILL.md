@@ -315,6 +315,8 @@ affinity mean -7.81 / median -7.96 / best -9.97 (ChEMBL 1차 세트 -7.98 / -12.
 - 서술: 표·그림 중심, 텍스트는 함축 서술. 수치·표는 실제 실행 결과로만 기재하며 근거는 `experiment/results/` CSV로 뒷받침.
 - 그림: 보고서 본문에 그림 12장 삽입(PDB 구조·리간드·포즈·overlay·표면·상호작용 barcode·최종 후보 그리드 등).
 - 모델명 명시: 보고서 개요 및 기술 부분에 사용 모델명을 `Solar Pro 4`로 명시.
+- 모델·추론 설정(권장): `Solar Pro 4` 또는 `Solar Mini 4.5`로 보고서를 생성·재현할 때 **reasoning level은 `max`, context 크기는 모델이 허용하는 최대치**로 지정한다. 이 스킬은 13개 장의 실행 명세와 `experiment/results/` CSV·포즈 그림·상호작용 표를 한꺼번에 근거로 삼아야 하므로, 설정이 낮으면 단계·수치가 누락된 보고서가 나온다. 보고서 재현·검증은 같은 설정(reasoning `max`·최대 context)에서 이루어지므로, 보고서 메타데이터의 모델명 옆에 실제 사용한 reasoning·context 설정을 함께 적어 두는 것을 권장한다(확인되지 않은 설정값은 적지 않는다).
+- 타겟 선정 이유: §1 개요에 **왜 이 표적을 골랐는지**를 (a) 질환 연관성, (b) 표적·구조 근거, (c) 데이터 가용성 순으로 명시한다. 예: EGFR — 비소세포폐암(NSCLC) 등 항암 표적, `PDB 1M17`(erlotinib 공결정)로 ATP 결합 포켓이 규명된 구조, ChEMBL 37에서 EGFR 활성 화합물 209,178개 확보. "수업자료에서 가져왔다"처럼 조사·판단 과정이 드러나지 않는 서술은 쓰지 않는다.
 - 변환: `report/_make_pdf.py`(markdown → playwright chromium PDF). 실행 전 `playwright install chromium` 필요. weasyprint는 cairo DLL 누락으로 사용 불가.
 - 제출 패키지: `report/AI딥러닝기초_EGFR_가상스크리닝_보고서_20251287_안지혜.pdf`를 저장소에 커밋 포함.
 
